@@ -1,0 +1,23 @@
+databaseChangeLog:
+  - changeSet:
+      id: 004-insert-admin-user
+      author: vadikkamskiy
+      changes:
+        - insert:
+            tableName: users
+            columns:
+              - column:
+                  name: email
+                  value: admin@bank.com
+
+              - column:
+                  name: password
+                  value: $2a$10$s6dA5SRLFPACC2QwpzdeXu3/0970obYY4Pai3lFErg5YvOgQWBPyS
+
+              - column:
+                  name: role
+                  value: ADMIN
+
+              - column:
+                  name: created_at
+                  valueDate: now()
